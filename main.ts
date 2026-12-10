@@ -15,8 +15,8 @@ import { readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const REFERRAL_LINK = "https://make.fun/r/fjbbmp47";
-const REFERRAL_CODE = "fjbbmp47";
+const REFERRAL_LINK = "https://make.fun/r/8vbcqakg";
+const REFERRAL_CODE = "8vbcqakg";
 const OWNER = "wonk12";
 const REPO = "make-fun-guide";
 const SLUG = "bring-the-humans-02";
