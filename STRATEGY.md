@@ -93,7 +93,7 @@ One change to try next time:
 
 Review a batch of at least five completed attempts before drawing a personal conclusion about which bounty types fit best. Even then, treat the record as a small personal sample, not a forecast of future income or platform-wide odds.
 
-Two operator stories cited in the Dec 10 brief—one report of 143 entries with one reported winning entry, and another report about a week of AI-agent earning attempts—are anecdotes, not a representative sample or a success-rate estimate. They support tracking fit, time, cost, and results; they do not prove that either mass submission or a single-entry approach will win.
+Two self-reported operator stories illustrate variance—one describes 143 entries with a reported winning entry, and another describes a week of AI-agent earning attempts. They are anecdotes, not a representative sample or a success-rate estimate. Track fit, time, cost, and results rather than inferring odds or copying a submission-volume target.
 
 ## Sources
 
