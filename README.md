@@ -40,6 +40,7 @@ steps after it are the same loop with the details filled in.
 - [How the money side works](#how-the-money-side-works)
 - [Your own referral link](#your-own-referral-link)
 - [Tips learned the hard way](#tips-learned-the-hard-way)
+- [A strategy for simple entries that can win](#a-strategy-for-simple-entries-that-can-win)
 - [FAQ](#faq)
 
 ## The five-minute version
@@ -239,6 +240,12 @@ signing up through the link above is the nicest way to say thanks.
 - **Keep the whole build in the recorded sessions** — draft, run, fix, revise.
   The revision is not wasted time; the checks literally count it.
 - **Read the status page like a todo list.** Every rejection names its fix.
+
+## A strategy for simple entries that can win
+
+Simple is not the same as incomplete. Aim for the smallest complete entry that directly meets the bounty's published metric and is easy to demonstrate. No tactic guarantees a prize, and the specific bounty's rules and kit always take precedence.
+
+See [STRATEGY.md](STRATEGY.md) for a time-boxed bounty-selection rubric, idea-to-submit workflow, default time and spend limits, and a post-bounty learning log.
 
 ## FAQ
 
